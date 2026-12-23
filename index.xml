@@ -3,13 +3,23 @@
         <title>Mortis Dev Blog</title>
         <link>https://morti12.github.io/</link>
         <description>Hello and welcome on Mortis Dev Blog</description>
-        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Tue, 25 Nov 2025 21:58:51 &#43;0100</lastBuildDate>
+        <generator>Hugo -- gohugo.io</generator><language>en-us</language><lastBuildDate>Wed, 23 Dec 2026 18:18:00 &#43;0100</lastBuildDate>
             <atom:link href="https://morti12.github.io/index.xml" rel="self" type="application/rss+xml" />
         <item>
+    <title>Fixing Bluetooth Headphones That Won&#39;t Connect on Linux</title>
+    <link>https://morti12.github.io/posts/fix-bluetooth-headphones-on-linux/</link>
+    <pubDate>Wed, 23 Dec 2026 18:18:00 &#43;0100</pubDate>
+    <author>xxxx</author>
+    <guid>https://morti12.github.io/posts/fix-bluetooth-headphones-on-linux/</guid>
+    <description><![CDATA[<p>I wanted to do something really simple: connect my AKG N9 Hybrid headphones to my Linux laptop. Pairing over the KDE Bluetooth settings worked without any problems, the headphones showed up in the list, everything looked fine&hellip; but they just wouldn&rsquo;t stay connected. 🎧 In the end, I had to leave the settings and do the pairing on the command line. Let me show you what was going on! 🤓</p>
+<h2 id="step-1-finding-the-real-error">Step 1: Finding the Real Error</h2>
+<p>The KDE Bluetooth settings didn&rsquo;t tell me much, so I went to the terminal. First, look up the MAC address of your headphones:</p>]]></description>
+</item>
+<item>
     <title>Mounting OneDrive on Linux for a Native Feel</title>
     <link>https://morti12.github.io/posts/mount-onedrive-over-rclone-on-startup-over-systemd/</link>
     <pubDate>Tue, 25 Nov 2025 21:58:51 &#43;0100</pubDate>
-    <author>Morti</author>
+    <author>xxxx</author>
     <guid>https://morti12.github.io/posts/mount-onedrive-over-rclone-on-startup-over-systemd/</guid>
     <description><![CDATA[<p>I recently switched to Linux full-time and one of the first hurdles was getting my cloud storage to feel native. I use OneDrive for a lot of stuff, and I wanted it to just be there in my file manager when I boot up my machine, Yes I know, on one hand you say good bye to Windows and on the other hand you are still using the services. I use OneDrive because my whole family needs Office and also a cloud storage, and I have to admit, that the family package is cheap 🤑. After a bit of tinkering, I found a pretty sweet setup using <code>rclone</code> and <code>systemd</code>. Let me show you how I did it! 🤓</p>]]></description>
 </item>
@@ -17,9 +27,9 @@
     <title>Hello World</title>
     <link>https://morti12.github.io/posts/hello-world/</link>
     <pubDate>Tue, 09 Sep 2025 20:51:31 &#43;0200</pubDate>
-    <author>Morti</author>
+    <author>xxxx</author>
     <guid>https://morti12.github.io/posts/hello-world/</guid>
-    <description><![CDATA[<p>Every good program starts with a lovely <code>Hello World</code>. So this dev blog should also start with it. On the other hand, it is also a chance for me to get to know <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer ">Hugo</a> and I also want to introduce myself. Two birds with one stone 🤘</p>
+    <description><![CDATA[<p>Every good program starts with a lovely <code>Hello World</code>. So this dev blog should also start with it. On the other hand, it is also a chance for me to get to know <a href="https://gohugo.io/" target="_blank" rel="noopener noreferrer ">Hugo</a> and I also want to introduce myself. Two birds with one stone 🤘</p>
 <h2 id="introduction">Introduction</h2>
 <p>Hi everyone! My real name is Martin, but everyone calls me Morti. I life in the heart of Europe in Austria. I&rsquo;m a software developer and I earn my bread with it 😋</p>]]></description>
 </item>
